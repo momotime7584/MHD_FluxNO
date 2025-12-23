@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Data files (너무 크므로 제외)
+data/*.npy
+data/test/*.npy
+
+# Checkpoints (용량 큼)
+checkpoints/*.pt
+
+# Evaluation results
+evaluation_results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+test_*.png
+
+# Keep directory structure
+!data/.gitkeep
+!checkpoints/.gitkeep
+!evaluation_results/.gitkeep
